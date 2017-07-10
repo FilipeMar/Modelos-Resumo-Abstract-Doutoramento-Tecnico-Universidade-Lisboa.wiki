@@ -16,7 +16,7 @@ Pages : .pages
 ***
 
 
-Model Files for the Abstract and resumos to deliver with the Phd.Thesis at the Post-Graduate Office.
+Model Files for the Abstract and Resumos to deliver with the Phd.Thesis at the Post-Graduate Office.
 
 The Resumo Alargado in portuguese is necessary if the Thesis was written in english or another EU official language.
 
